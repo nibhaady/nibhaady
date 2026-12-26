@@ -12,23 +12,54 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/nibha-adyanthaya-b76268223"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:adyanthaya.n@northeastern.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=nibhaady&style=for-the-badge&color=7F5AF0&label=Profile+views" alt="Profile views"/>
 </p>
 
 ---
 
 ## 👩‍💻 About Me
 
-I build **reliable backend systems, data pipelines and AI applications**. I've shipped production software for 3 years: REST APIs and supply-chain automation at **HP**, and backend services and data tools at an investment firm in Boston.
+I build **reliable backend systems, data pipelines and AI applications**. I'm pursuing an M.S. in Computer Science at **Northeastern University** after 3 years of shipping production software in supply chain and finance.
 
-- 🔬 Starting a research apprenticeship with **Prof. Joydeep Mitra** at Northeastern (Spring 2027): studying whether **StaticNose**, a code-smell detection tool for Java, helps students make better design decisions
 - 🔭 Building multi-agent RAG systems with LangGraph
 - 🌱 Going deeper on distributed systems and AWS
 - 💬 Ask me about backend architecture, SQL performance, or RAG evaluation
 
 ---
 
-## 🚀 Featured Projects
+## 💼 Experience
+
+### 🏦 Software Engineering & BI Co-op · Investment firm, Boston
+<sub>Jun 2026 – Dec 2026 · C#, .NET, Blazor, SQL Server, Azure DevOps</sub>
+
+- Re-architected an internal data integration into a separate **API and worker service**, isolating failures to improve reliability
+- Benchmarked alternative processing designs for **performance and memory** and documented trade-offs to guide production decisions
+- Built a **self-service internal application** and the **ETL pipelines and stored procedures** behind it, from testing to production
+- Automated build, test and deployment with **CI/CD pipelines**; took part in code reviews and wrote design docs
+
+### 🖨️ Software Engineer I · HP Inc., Bengaluru
+<sub>Aug 2023 – Aug 2025 (Intern Feb – Jul 2023) · REST APIs, SQL, SAP, Power BI</sub>
+
+- Built **REST API services** automating master-data flow across HP's global supply-chain systems, cutting manual validation work by **~40%**
+- Owned **50+ production batch jobs** end to end, debugging failures to root cause with SQL
+- Led testing for HP's **SAP cloud migration** with **100% test-case coverage** and an on-time cutover
+- Refactored production-critical modules and added **unit and integration test suites** to catch regressions before release
+
+---
+
+## 🔬 Research
+
+### StaticNose · Research Apprentice with Prof. Joydeep Mitra, Northeastern
+<sub>Starting Spring 2027 · Software engineering education</sub>
+
+Does a code-smell detection tool actually help students make better design decisions? I'll be studying how students respond to **StaticNose**, a tool that flags design problems in Java code such as long methods, overloaded classes and duplicated code.
+
+- Building a **codebook** to categorize students' reasons for fixing or ignoring each smell
+- Judging whether the tool was **right or a false alarm**, and whether students' decisions and reasoning were sound
+- Using the findings to make StaticNose a **better teaching tool**
+
+---
+
+## 🚀 Projects
 
 <table>
   <tr>
@@ -77,19 +108,6 @@ I build **reliable backend systems, data pipelines and AI applications**. I've s
   <img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/CI%2FCD-2CB67D?style=for-the-badge&logo=githubactions&logoColor=white"/>
   <img src="https://img.shields.io/badge/REST_APIs-7F5AF0?style=for-the-badge"/>
-</p>
-
----
-
-## 📊 GitHub Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=nibhaady&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub stats"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nibhaady&layout=compact&theme=tokyonight&hide_border=true&border_radius=12" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=nibhaady&theme=tokyonight&hide_border=true&border_radius=12" alt="GitHub streak"/>
 </p>
 
 <!-- Footer wave -->
