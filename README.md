@@ -1,69 +1,132 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Nibha Adyanthaya, software engineer. Career shown as a git log: B.E. Computer Science (2019), HP intern (2023), HP software engineer (2023–25), M.S. at Northeastern (2025), co-op (2026), research apprenticeship (2027)." src="assets/hero-light.svg" width="100%">
-</picture>
+<a id="top"></a>
+<h1 align="center">Nibha Adyanthaya</h1>
 
 <p align="center">
-  <a href="#experience">Experience</a> &nbsp;|&nbsp;
-  <a href="#research">Research</a> &nbsp;|&nbsp;
-  <a href="#projects">Projects</a> &nbsp;|&nbsp;
-  <a href="#stack">Stack</a> &nbsp;|&nbsp;
-  <a href="https://www.linkedin.com/in/nibha-adyanthaya-b76268223">LinkedIn</a> &nbsp;|&nbsp;
-  <a href="mailto:adyanthaya.n@northeastern.edu">Email</a>
+  Software engineer building backend systems, data pipelines and AI applications<br>
+  M.S. Computer Science at Northeastern University, Boston
 </p>
 
-I build backend systems, data pipelines and AI applications. After three years of shipping production software in supply chain and finance, I'm doing an M.S. in Computer Science at Northeastern. I like work where reliability matters: isolating failures, tracing bad data to its root cause, and testing before release.
+<p align="center">
+  <a href="#about"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-about-dark.svg"><img alt="About" src="assets/nav-about-light.svg" height="40"></picture></a>
+  <a href="#experience"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-experience-dark.svg"><img alt="Experience" src="assets/nav-experience-light.svg" height="40"></picture></a>
+  <a href="#research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-research-dark.svg"><img alt="Research" src="assets/nav-research-light.svg" height="40"></picture></a>
+  <a href="#projects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-projects-dark.svg"><img alt="Projects" src="assets/nav-projects-light.svg" height="40"></picture></a>
+  <a href="#stack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/nav-stack-dark.svg"><img alt="Skills" src="assets/nav-stack-light.svg" height="40"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nibha-adyanthaya-b76268223"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:adyanthaya.n@northeastern.edu"><img src="https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
+<br>
+
+## About
+
+<table>
+<tr>
+<td width="60%" valign="top">
+
+I build reliable backend systems, data pipelines and AI applications. Before Northeastern, I spent three years shipping production software in supply chain and finance.
+
+I enjoy work where reliability matters: isolating failures, tracing bad data to its root cause, and testing before release.
+
+</td>
+<td width="40%" valign="top">
+
+**Right now**
+- 🎓 M.S. Computer Science, Northeastern
+- 🔬 Research on software design education
+- 🤖 Building multi-agent RAG systems
+- ☁️ Learning distributed systems and AWS
+
+</td>
+</tr>
+</table>
+
+<p align="right"><a href="#top">Back to top ↑</a></p>
 
 ## Experience
 
-<details>
-<summary><b>Software Engineering & BI Co-op</b>, investment firm, Boston &nbsp;<sub>Jun – Dec 2026</sub></summary>
-<br>
+<table>
+<tr>
+<td width="30%" valign="top">
+
+**Software Engineering & BI Co-op**<br>
+<sub>Investment firm, Boston</sub>
+
+</td>
+<td valign="top">
 
 - Re-architected an internal data integration into a separate API and worker service, so one failure no longer takes down the whole app
-- Benchmarked alternative processing designs for speed and memory, and documented the trade-off that set the production configuration
-- Built a self-service internal application and the ETL pipelines and stored procedures behind it, from testing to production
+- Benchmarked processing designs for speed and memory to guide production decisions
+- Built a self-service internal app and the ETL pipelines and stored procedures behind it
 - Automated build, test and deployment with CI/CD; took part in code reviews and wrote design docs
 
 <sub>C# · .NET · Blazor · SQL Server · Azure DevOps</sub>
-</details>
 
-<details>
-<summary><b>Software Engineer I</b>, HP Inc., Bengaluru &nbsp;<sub>Aug 2023 – Aug 2025</sub></summary>
-<br>
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
 
-- Built REST API services that automate master-data flow across HP's global supply-chain systems, cutting manual validation work by about 40%
+**Software Engineer I**<br>
+<sub>HP Inc., Bengaluru</sub>
+
+</td>
+<td valign="top">
+
+- Built REST API services automating master-data flow across HP's global supply-chain systems, cutting manual validation by about 40%
 - Owned 50+ production batch jobs end to end, debugging failures to root cause with SQL
 - Led testing for HP's SAP cloud migration, with 100% test-case coverage and an on-time cutover
-- Refactored production-critical modules and added unit and integration tests that caught regressions before release
+- Added unit and integration tests that caught regressions before release
 
 <sub>REST APIs · SQL · SAP · Power BI</sub>
-</details>
 
-<details>
-<summary><b>Software Engineering Intern</b>, HP Inc., Bengaluru &nbsp;<sub>Feb – Jul 2023</sub></summary>
-<br>
+</td>
+</tr>
+<tr>
+<td width="30%" valign="top">
 
-- Built and tested backend OData API services and validated their data integration on SAP BTP
-</details>
+**Software Engineering Intern**<br>
+<sub>HP Inc., Bengaluru</sub>
+
+</td>
+<td valign="top">
+
+- Built and tested backend OData API services on SAP BTP
+
+</td>
+</tr>
+</table>
+
+<p align="right"><a href="#top">Back to top ↑</a></p>
 
 ## Research
 
-> [!NOTE]
-> **Does a code-smell detector actually help students design better code?**
-> Starting Spring 2027, I'm a research apprentice with Prof. Joydeep Mitra at Northeastern, studying how students respond to **StaticNose**, a tool that flags long methods, overloaded classes and duplicated code in Java.
+<table>
+<tr>
+<td width="30%" valign="top">
 
-<details>
-<summary>What I'll be doing</summary>
-<br>
+**Research Apprentice**<br>
+<sub>Northeastern University<br>with Prof. Joydeep Mitra<br>Starting Spring 2027</sub>
 
-- Building a codebook that captures why students fix or ignore each smell, such as design reasons, time pressure or misunderstanding the warning
-- Labeling student reports with a partner and checking that our labels agree
-- Judging whether each flag was a real problem or a false alarm, and whether the student's decision and reasoning held up
-- Checking students' code to confirm they made the changes they reported
-- Using what we learn to make StaticNose a better teaching tool
-</details>
+</td>
+<td valign="top">
+
+**Does a code-smell detector help students design better code?**
+
+I'll study how students respond to **StaticNose**, a tool that flags design problems like long methods, overloaded classes and duplicated code in Java.
+
+- Build a codebook of why students fix or ignore each warning
+- Judge whether each warning was real or a false alarm, and whether students' decisions held up
+- Use the findings to make StaticNose a better teaching tool
+
+</td>
+</tr>
+</table>
+
+<p align="right"><a href="#top">Back to top ↑</a></p>
 
 ## Projects
 
@@ -78,14 +141,19 @@ I build backend systems, data pipelines and AI applications. After three years o
   </picture></a>
 </p>
 
-<sub>The Research Copilot is a team project built with <a href="https://github.com/NityaRavi12">@NityaRavi12</a>. Click a card to open its repo.</sub>
+<sub>Click a card to open the repo. The Research Copilot is a team project with <a href="https://github.com/NityaRavi12">@NityaRavi12</a>.</sub>
 
-## Stack
+<p align="right"><a href="#top">Back to top ↑</a></p>
 
-<img src="https://skillicons.dev/icons?i=python,java,cs,dotnet,mysql,mongodb,aws,azure,docker,git,linux&perline=11" alt="Python, Java, C#, .NET, MySQL, MongoDB, AWS, Azure, Docker, Git, Linux">
+## Skills
 
-Also: SQL Server, SAP HANA, Qdrant, LangGraph, REST APIs, CI/CD, JUnit
+<table>
+<tr>
+<td width="25%" valign="top"><b>Languages</b><br><br><img src="https://skillicons.dev/icons?i=python,java,cs&perline=3" alt="Python, Java, C#"><br><sub>Python, Java, C#, SQL</sub></td>
+<td width="25%" valign="top"><b>Backend & Cloud</b><br><br><img src="https://skillicons.dev/icons?i=dotnet,aws,azure&perline=3" alt=".NET, AWS, Azure"><br><sub>.NET, REST APIs, AWS, Azure DevOps</sub></td>
+<td width="25%" valign="top"><b>Data</b><br><br><img src="https://skillicons.dev/icons?i=mysql,mongodb&perline=2" alt="MySQL, MongoDB"><br><sub>SQL Server, MySQL, MongoDB, SAP HANA</sub></td>
+<td width="25%" valign="top"><b>Tools & AI</b><br><br><img src="https://skillicons.dev/icons?i=docker,git,linux&perline=3" alt="Docker, Git, Linux"><br><sub>Docker, Git, CI/CD, LangGraph, Qdrant</sub></td>
+</tr>
+</table>
 
----
-
-<sub>Thanks for reading the log. The best way to reach me is <a href="https://www.linkedin.com/in/nibha-adyanthaya-b76268223">LinkedIn</a>.</sub>
+<p align="right"><a href="#top">Back to top ↑</a></p>
