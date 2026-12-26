@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290">
+<title>Agentic AI Research Copilot: Multi-agent RAG over the MITRE ATT&amp;CK knowledge base</title>
+<style>.t{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:27px;font-weight:700;letter-spacing:-.4px}.d{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:17px}.b{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:16.5px}.m{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13.5px}.f{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-style:italic}</style>
+<rect x="1" y="1" width="598" height="288" rx="16" fill="#FFFFFF" stroke="#E1E4EF" stroke-width="2"/>
+<rect x="1" y="24" width="6" height="242" rx="3" fill="#6D5AE6"/>
+<text x="36" y="62" class="t" fill="#1A1D33">Agentic AI Research Copilot</text>
+<text x="36" y="94" class="d" fill="#636987">Multi-agent RAG over the MITRE ATT&amp;CK knowledge base</text>
+<circle cx="42" cy="131" r="3.5" fill="#6D5AE6"/>
+<text x="56" y="136" class="b" fill="#1A1D33">Grounding checks and self-correction loops</text>
+<circle cx="42" cy="161" r="3.5" fill="#6D5AE6"/>
+<text x="56" y="166" class="b" fill="#1A1D33">Beats a naive RAG baseline on faithfulness and recall</text>
+<circle cx="42" cy="191" r="3.5" fill="#6D5AE6"/>
+<text x="56" y="196" class="b" fill="#1A1D33">Planner splits questions and writes cited reports</text>
+<rect x="36" y="222" width="75" height="28" rx="6" fill="none" stroke="#6D5AE6" stroke-width="1.5"/>
+<text x="73.5" y="241" text-anchor="middle" class="m" fill="#1A1D33">Python</text>
+<rect x="121" y="222" width="101" height="28" rx="6" fill="none" stroke="#6D5AE6" stroke-width="1.5"/>
+<text x="171.5" y="241" text-anchor="middle" class="m" fill="#1A1D33">LangGraph</text>
+<rect x="232" y="222" width="75" height="28" rx="6" fill="none" stroke="#6D5AE6" stroke-width="1.5"/>
+<text x="269.5" y="241" text-anchor="middle" class="m" fill="#1A1D33">Qdrant</text>
+<rect x="317" y="222" width="101" height="28" rx="6" fill="none" stroke="#6D5AE6" stroke-width="1.5"/>
+<text x="367.5" y="241" text-anchor="middle" class="m" fill="#1A1D33">Llama 3.3</text>
+</svg>

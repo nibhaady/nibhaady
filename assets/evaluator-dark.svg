@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="290" viewBox="0 0 600 290">
+<title>Smart Evaluator: Automatic grading of handwritten exam answers</title>
+<style>.t{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:27px;font-weight:700;letter-spacing:-.4px}.d{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:17px}.b{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:16.5px}.m{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:13.5px}.f{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:14px;font-style:italic}</style>
+<rect x="1" y="1" width="598" height="288" rx="16" fill="#1E2340" stroke="#2C3257" stroke-width="2"/>
+<rect x="1" y="24" width="6" height="242" rx="3" fill="#2BB3A3"/>
+<text x="36" y="62" class="t" fill="#EEF0FA">Smart Evaluator</text>
+<text x="36" y="94" class="d" fill="#8D93B5">Automatic grading of handwritten exam answers</text>
+<circle cx="42" cy="131" r="3.5" fill="#2BB3A3"/>
+<text x="56" y="136" class="b" fill="#EEF0FA">OCR combined with TF-IDF and cosine similarity</text>
+<circle cx="42" cy="161" r="3.5" fill="#2BB3A3"/>
+<text x="56" y="166" class="b" fill="#EEF0FA">Thresholds tuned against graded samples</text>
+<circle cx="42" cy="191" r="3.5" fill="#2BB3A3"/>
+<text x="56" y="196" class="b" fill="#EEF0FA">Stays accurate on noisy OCR input</text>
+<rect x="36" y="222" width="75" height="28" rx="6" fill="none" stroke="#2BB3A3" stroke-width="1.5"/>
+<text x="73.5" y="241" text-anchor="middle" class="m" fill="#EEF0FA">Python</text>
+<rect x="121" y="222" width="49" height="28" rx="6" fill="none" stroke="#2BB3A3" stroke-width="1.5"/>
+<text x="145.5" y="241" text-anchor="middle" class="m" fill="#EEF0FA">NLP</text>
+<rect x="180" y="222" width="49" height="28" rx="6" fill="none" stroke="#2BB3A3" stroke-width="1.5"/>
+<text x="204.5" y="241" text-anchor="middle" class="m" fill="#EEF0FA">OCR</text>
+<rect x="239" y="222" width="41" height="28" rx="6" fill="none" stroke="#2BB3A3" stroke-width="1.5"/>
+<text x="259.5" y="241" text-anchor="middle" class="m" fill="#EEF0FA">ML</text>
+</svg>

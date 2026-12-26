@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500">
+<title>Nibha Adyanthaya: career shown as a git commit log</title>
+<style>
+.name{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:60px;font-weight:700;letter-spacing:-1.5px}
+.tag{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:21px}
+.msg{font-family:'Avenir Next','Segoe UI Variable','Segoe UI',Helvetica,Arial,sans-serif;font-size:17px}
+.mono{font-family:'JetBrains Mono','SF Mono',Menlo,Consolas,'DejaVu Sans Mono',monospace;font-size:14px}
+.ln{fill:none;stroke-width:3;stroke-linecap:round}
+.row{opacity:0;animation:in .5s ease-out forwards}
+.pulse{transform-origin:92px 262px;animation:pulse 2.4s ease-out 1.8s infinite}
+@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+@keyframes pulse{0%{transform:scale(1);opacity:.9}100%{transform:scale(2.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.row{animation:none;opacity:1}.pulse{animation:none;opacity:0}}
+</style>
+<rect width="1200" height="500" rx="22" fill="#161A2E"/>
+<text x="56" y="108" class="name" fill="#EEF0FA">Nibha Adyanthaya</text>
+<text x="58" y="150" class="tag" fill="#8D93B5">Software engineer working on backend systems, data pipelines and AI.</text>
+<rect x="40" y="186" width="1120" height="276" rx="14" fill="#1E2340" stroke="#2C3257"/>
+<text x="68" y="222" class="mono" fill="#8D93B5">$ git log --graph nibha</text>
+<line x1="40" y1="238" x2="1160" y2="238" stroke="#2C3257"/>
+<path class="ln" d="M122 432 L122 330" stroke="#2BB3A3"/>
+<path class="ln" d="M122 432 C122 416 92 414 92 398 L92 262" stroke="#8B7CF6"/>
+<path class="ln" d="M122 330 C122 316 92 314 92 296" stroke="#2BB3A3"/>
+<g class="row" style="animation-delay:1.35s">
+<circle class="pulse" cx="92" cy="262" r="7" fill="none" stroke="#F2A93B" stroke-width="2"/>
+<circle cx="92" cy="262" r="7" fill="#F2A93B"/>
+<text x="168" y="267" class="mono" fill="#8D93B5">9e4c2a1</text>
+<rect x="262" y="249" width="112" height="26" rx="13" fill="#F2A93B"/>
+<text x="318" y="267" text-anchor="middle" class="mono" font-weight="700" fill="#161A2E">HEAD → main</text>
+<text x="388" y="268" class="msg" fill="#EEF0FA">Start research apprenticeship on StaticNose with Prof. Joydeep Mitra</text>
+<text x="1100" y="267" text-anchor="end" class="mono" fill="#8D93B5">2027</text>
+</g>
+<g class="row" style="animation-delay:1.13s">
+<circle cx="92" cy="296" r="6.5" fill="#1E2340" stroke="#8B7CF6" stroke-width="3"/>
+<text x="168" y="301" class="mono" fill="#8D93B5">7b1f0d3</text>
+<text x="262" y="302" class="msg" fill="#EEF0FA">Re-architect a data integration into API and worker services (co-op)</text>
+<text x="1100" y="301" text-anchor="end" class="mono" fill="#8D93B5">2026</text>
+</g>
+<g class="row" style="animation-delay:0.91s">
+<circle cx="122" cy="330" r="6.5" fill="#1E2340" stroke="#2BB3A3" stroke-width="3"/>
+<text x="168" y="335" class="mono" fill="#8D93B5">5a8e6c2</text>
+<text x="262" y="336" class="msg" fill="#EEF0FA">Begin M.S. Computer Science at Northeastern University</text>
+<text x="1100" y="335" text-anchor="end" class="mono" fill="#8D93B5">2025</text>
+</g>
+<g class="row" style="animation-delay:0.69s">
+<circle cx="92" cy="364" r="6.5" fill="#1E2340" stroke="#8B7CF6" stroke-width="3"/>
+<text x="168" y="369" class="mono" fill="#8D93B5">3d2b9f7</text>
+<text x="262" y="370" class="msg" fill="#EEF0FA">Automate HP supply-chain data flows, cutting manual checks by ~40%</text>
+<text x="1100" y="369" text-anchor="end" class="mono" fill="#8D93B5">2023–25</text>
+</g>
+<g class="row" style="animation-delay:0.47s">
+<circle cx="92" cy="398" r="6.5" fill="#1E2340" stroke="#8B7CF6" stroke-width="3"/>
+<text x="168" y="403" class="mono" fill="#8D93B5">2c7a4e8</text>
+<text x="262" y="404" class="msg" fill="#EEF0FA">Join HP as a software engineering intern</text>
+<text x="1100" y="403" text-anchor="end" class="mono" fill="#8D93B5">2023</text>
+</g>
+<g class="row" style="animation-delay:0.25s">
+<circle cx="122" cy="432" r="6.5" fill="#1E2340" stroke="#2BB3A3" stroke-width="3"/>
+<text x="168" y="437" class="mono" fill="#8D93B5">0f1d3b5</text>
+<text x="262" y="438" class="msg" fill="#EEF0FA">Init: B.E. Computer Science</text>
+<text x="1100" y="437" text-anchor="end" class="mono" fill="#8D93B5">2019</text>
+</g>
+</svg>
